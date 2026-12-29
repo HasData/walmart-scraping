@@ -4,6 +4,10 @@
 
 Working Python examples for Walmart product data, from collecting card URLs off the search pages to a complete scraper, plus a measured comparison of the three places the same product data lives on a card. The written tutorial is [Web Scraping Walmart Using Python](https://hasdata.com/blog/web-scraping-walmart-using-python?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-walmart-using-python&utm_content=walmart-scraping-readme).
 
+All examples except `ex_blocked.py` fetch Walmart pages through the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-walmart-using-python&utm_content=walmart-scraping-readme-link). The `ex_complete.py` example parses the embedded product JSON in Python. The [HasData Walmart Scraper API](https://hasdata.com/apis/walmart-api?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-walmart-using-python&utm_content=walmart-scraping-readme-link) returns product data as JSON, so no parser is needed.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-walmart-using-python&utm_content=walmart-scraping-readme-link) · [Walmart Product documentation](https://docs.hasdata.com/apis/walmart/product?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-walmart-using-python&utm_content=walmart-scraping-readme-link)
+
 ## Table of Contents
 
 - [Requirements](#requirements)
