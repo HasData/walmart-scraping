@@ -39,15 +39,19 @@ walmart-scraping/
 │   ├── ex_selectors.py     # the five-field selector route
 │   ├── ex_nextdata.py      # the __NEXT_DATA__ route
 │   ├── ex_api_params.py    # request parameters that matter
-│   └── ex_complete.py      # the full scraper, links to CSV
-└── study/                  # the three-sources measurement + raw JSON
+│   ├── ex_complete.py      # reads links.csv, writes result.csv
+│   └── keywords.txt        # sample keywords for ex_links.py
+├── charts/                 # the study chart
+└── study/
+    ├── sources_study.py    # the three-sources measurement
+    └── results/            # raw JSON
 ```
 
 A sample `keywords.txt` ships next to the scripts, and the collectors write `links.csv` and `result.csv` beside it.
 
 ## The Examples
 
-The route starts where Walmart actually pushes back. `ex_blocked.py` shows the challenge page a plain request gets, `ex_links.py` collects product URLs from one search page per keyword in `keywords.txt`, `ex_selectors.py` reads the five visible fields the tutorial teaches, `ex_nextdata.py` parses the embedded `__NEXT_DATA__` JSON instead, and `ex_complete.py` chains it all into a CSV.
+The route starts where Walmart actually pushes back. `ex_blocked.py` shows the challenge page a plain request gets, `ex_links.py` collects product URLs from one search page per keyword in `keywords.txt`, `ex_selectors.py` reads the five visible fields the tutorial teaches, `ex_nextdata.py` parses the embedded `__NEXT_DATA__` JSON instead, and `ex_complete.py` reads the `links.csv` that `ex_links.py` writes and turns every card into a row of `result.csv`, so run `ex_links.py` first.
 
 ## The Sources Study
 
